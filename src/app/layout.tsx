@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HR Policy Answer Bot",
-  description: "AI-powered HR policy Q&A for employees",
+  title: "Alike",
+  description:
+    "Before a people lead grants a policy exception, Alike shows the last similar decisions and files a time-bounded record a person still has to approve.",
 };
 
 export default function RootLayout({
