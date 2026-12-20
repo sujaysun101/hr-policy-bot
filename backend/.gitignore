@@ -1,0 +1,9 @@
+/.bundle
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+/storage/*.sqlite3
+/db/*.sqlite3
+/config/master.key
+/config/credentials/*.key

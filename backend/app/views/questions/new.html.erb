@@ -1,0 +1,24 @@
+<h1>Ask the handbook</h1>
+<p>Answers come only from your company's handbook. If the handbook does
+not cover a question, the answer says so instead of guessing.</p>
+
+<%= form_with url: questions_path, method: :post, local: true do |form| %>
+  <%= form.label :question, "Your question" %>
+  <%= form.text_field :question, required: true %>
+  <%= form.submit "Ask" %>
+<% end %>
+
+<% if defined?(@answer) && @answer %>
+  <section>
+    <h2>Answer</h2>
+    <p><%= simple_format(@answer) %></p>
+    <% if @citations.present? %>
+      <h3>Sources</h3>
+      <ul>
+        <% @citations.each do |citation| %>
+          <li><%= citation[:document] %>, section <%= citation[:chunk] %></li>
+        <% end %>
+      </ul>
+    <% end %>
+  </section>
+<% end %>
